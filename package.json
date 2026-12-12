@@ -1,0 +1,27 @@
+{
+  "name": "autoscaling-orchestrator-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yash1022/autoscaling-orchestrator-service.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yash1022/autoscaling-orchestrator-service/issues"
+  },
+  "homepage": "https://github.com/yash1022/autoscaling-orchestrator-service#readme",
+  "dependencies": {
+    "@aws-sdk/client-auto-scaling": "^3.1136.0",
+    "dotenv": "^18.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
